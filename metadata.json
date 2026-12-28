@@ -1,0 +1,6 @@
+{
+  "name": "ExpiryAlert",
+  "description": "Track expiry dates of groceries, medicines, cosmetics, dairy, and household products with automatic alerts and local backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
